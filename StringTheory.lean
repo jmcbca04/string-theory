@@ -6,3 +6,6 @@ import StringTheory.Casimir
 import StringTheory.EulerMaclaurin
 import StringTheory.CasimirGeneral
 import StringTheory.Buchdahl
+import StringTheory.ThermalIntegrals
+import StringTheory.StefanBoltzmann
+import StringTheory.Deconfinement
