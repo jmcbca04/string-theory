@@ -15,7 +15,7 @@ These are known results, not solutions to open problems. Lean checks that the ma
 from the stated assumptions. It can't check that the assumptions describe nature, so each section
 below says what was assumed.
 
-## Explained for a 5th grader
+## Simplified explanation
 
 **What is Lean?** Imagine a math teacher who never gets tired and never lets you skip a step. If
 even one step is wrong or missing, Lean says no. Everything in this repo got a yes.
@@ -147,4 +147,4 @@ assumptions are what deserve a human reader's attention.
 
 ## License
 
-[Apache License 2.0](LICENSE), the same license as Mathlib.
+[Apache License 2.0](LICENSE)
